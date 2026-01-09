@@ -1,0 +1,7 @@
+fastmcp
+mcp
+langgraph
+langchain
+langchain-core
+langchain-groq
+pydantic
