@@ -1,6 +1,6 @@
 """
-MCP client using FastMCP and Azure ChatOpenAI
-This client connects to the MCP server and uses Azure OpenAI to answer queries
+MCP client using FastMCP and Azure ChatOpenAI(currently Replaced with Groq)
+This client connects to the MCP server and uses Azure OpenAI(currently Replaced with Groq) to answer queries
 """
 
 import asyncio
